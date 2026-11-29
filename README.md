@@ -12,7 +12,7 @@ The Home page contains the Add a Crush action and available free-crush slots.
 
 ### Discover
 
-![Coy Discover page](docs/screenshots/discover-empty.png)
+![Coy Discover page](docs/screenshots/discover.png)
 
 The Discover page is the swipe feed. Use the buttons or drag a profile card left or right.
 
