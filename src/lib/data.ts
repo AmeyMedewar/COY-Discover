@@ -8,7 +8,7 @@ export type Profile = {
   interests: string[];
 };
 
-const names = ["Aisha","Maya","Zara","Nora","Sienna","Amara","Leila","Ivy","Aria","Priya","Chloe","Eva","Naomi","Sofia","Ruby","Tara","Mila","Jade","Lena","Freya","Mina","Kira","Alina","Sara","Bella","Nyla","Diana","Anya","Elena","Liv"];
+const names = ["Aisha","Maya","Zara","Nora","Sienna","Amara","Leila","Ivy","Aria","Priya","Chloe","Eva","Naomi","Sofia","Ruby","Tara","Mila","Jade","Lena","Freya","Mina","Kira","Alina","Sara","Bella","Nyla","Diana","Anya","Elena","Liv","Avery","Cora","Isla","Ella","Nina","Rhea","Grace","Violet","Megan","Rosa"];
 const cities = ["New York","Brooklyn","Austin","Chicago","Seattle","Boston","Los Angeles","Miami","San Francisco","Portland"];
 const interests = ["Coffee","Travel","Music","Art","Fitness","Books","Food","Hiking","Design","Dancing","Films","Yoga","Photography","Thrift finds","Live shows"];
 

@@ -1,5 +1,5 @@
-import CoyApp from "./CoyApp";
+import DiscoverOnly from "./DiscoverOnly";
 
 export default function Home() {
-  return <CoyApp />;
+  return <DiscoverOnly />;
 }
